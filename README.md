@@ -41,11 +41,39 @@ Para isso funcionar em um único dia, a organização precisava reunir em um só
 
 ## Como o projeto evoluiu
 
-1. **Base:** página do evento, critérios de avaliação, prêmios para as equipes, login, cadastro de times e envio de propostas
-2. **Organização:** área administrativa e histórico de alterações
-3. **Avaliação:** área dos jurados, com notas por estrelas e justificativa
-4. **Integração:** cadastros e notas enviados para planilhas
-5. **Dia do evento:** ajustes nos prazos conforme a necessidade da organização
+### 1. Da ideia ao site
+Tínhamos o patrocínio da Lovable e queríamos demonstrar como era fácil e rápido usar a plataforma para construir uma solução. Assim surgiu a ideia de criar nela o próprio site de cadastro de times e propostas.
+
+### 2. O prompt de partida
+No primeiro prompt, expliquei o evento, o tema, as regras e os critérios de avaliação. Em seguida, inseri as logos dos patrocinadores e apoiadores.
+
+### 3. O cadastro dos times
+Com a página base pronta, partimos para o acesso dos times:
+- login com e-mail e senha;
+- cadastro do time, limitado a 4 integrantes, com um botão "+" para adicionar cada pessoa;
+- envio da proposta, com link da Lovable e resumo da solução;
+- horários-limite para o cadastro e para as propostas.
+
+### 4. O que mudou no caminho
+Ao descobrir as possibilidades da Lovable, decidimos centralizar também a avaliação no site:
+- os jurados ganharam um acesso exclusivo, com login e senha;
+- as propostas passaram a aparecer na página dos jurados, sem identificar os integrantes do time;
+- a avaliação individual ficou mais lúdica, com estrelas;
+- incluímos uma explicação dos critérios e das notas, para que todos os jurados usassem os mesmos conceitos;
+- a justificativa se tornou obrigatória, o que trouxe mais transparência;
+- o cálculo da nota final foi automatizado, com o peso de cada critério;
+- depois de salvas, as notas não podem ser alteradas.
+
+### 5. O acesso da organização
+Para que a WoHackers pudesse administrar a página na minha ausência, dei acesso de administrador a mais duas pessoas da comunidade. Também integramos o site ao Google Sheets, que recebia os cadastros e as notas. Assim, a organização e os mentores conseguiam ver melhor onde dar apoio durante o evento.
+
+### 6. O dia do evento
+Precisamos ajustar dois prazos: o do cadastro dos times e o do envio das propostas. Comunicamos as duas mudanças no grupo de WhatsApp do Ideathon, para garantir a transparência. Com as notas já calculadas e reunidas em um só lugar, também ficou mais rápido montar o ranking e divulgar as equipes vencedoras.
+
+### 7. O que esse processo mostrou
+O primeiro prompt resolveu a base. O restante veio de pensar em quem usaria o site: o que as equipes precisavam enviar, o que os jurados precisavam avaliar e o que a organização precisava acompanhar.
+
+No fim, alcançamos o objetivo: mostrar, na prática, que dá para criar uma solução de forma rápida, fácil e agradável com a Lovable. E o site não ficou só na demonstração: organizou e agilizou todas as entregas do Ideathon.
 
 ## Cuidados com segurança e justiça
 
