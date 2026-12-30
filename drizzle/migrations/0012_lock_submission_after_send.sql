@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "own sub update" ON public.submissions;

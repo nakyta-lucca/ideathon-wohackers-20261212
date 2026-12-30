@@ -1,0 +1,118 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795549575229,
+      "tag": "0000_ideathon_teams",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795551338371,
+      "tag": "0001_admin_area",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796686178038,
+      "tag": "0002_private_user_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796687163643,
+      "tag": "0003_team_member_columns_and_leader",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796687842686,
+      "tag": "0004_team_removals_and_proposal_limit",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796687912640,
+      "tag": "0005_jury_separate_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796688732358,
+      "tag": "0006_immutable_jury_evaluations",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796689476762,
+      "tag": "0007_jury_single_name_and_star_scores",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796770835440,
+      "tag": "0008_team_terms_acceptance",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796949628968,
+      "tag": "0009_judge_only_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1797031239312,
+      "tag": "0010_add_jury_score_justification",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1797088633811,
+      "tag": "0011_extend_team_registration_one_hour",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1797096386440,
+      "tag": "0012_lock_submission_after_send",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1797098605064,
+      "tag": "0013_extend_submission_deadline",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1797099330413,
+      "tag": "0014_allow_submission_edits_until_1525",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1797099353413,
+      "tag": "0015_optimize_temporary_submission_edit_access",
+      "breakpoints": true
+    }
+  ]
+}
