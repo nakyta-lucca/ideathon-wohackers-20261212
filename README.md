@@ -32,7 +32,7 @@ Para isso funcionar em um único dia, a organização precisava reunir em um só
 | Facilidade de implantação | 10% |
 | Uso da plataforma Lovable | 10% |
 
-<img width="1456" height="827" alt="Guia de pontuação dos jurados, com os quatro critérios e a escala de notas"" src="https://github.com/user-attachments/assets/e3e9d6d8-9e1d-4f5c-b56f-2a3410fc1be0" />
+<img width="1456" height="827" alt="Guia de pontuação dos jurados, com os quatro critérios e a escala de notas" src="https://github.com/user-attachments/assets/e3e9d6d8-9e1d-4f5c-b56f-2a3410fc1be0" />
 
 **Para a organização**
 - Painel com times, propostas e histórico de alterações
