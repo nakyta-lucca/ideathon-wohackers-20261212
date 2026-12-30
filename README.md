@@ -25,7 +25,7 @@ Para isso funcionar em um único dia, a organização precisava reunir em um só
 - Notas de 1 a 10 estrelas em quatro critérios, com justificativa obrigatória
 - Nota final calculada automaticamente
 
-![Tela de critérios de avaliação para os jurados]({<img width="1456" height="827" alt="Captura de Tela 2026-12-30 às 15 15 54" src="https://github.com/user-attachments/assets/e3e9d6d8-9e1d-4f5c-b56f-2a3410fc1be0" />)
+!{<img width="1456" height="827" alt="Captura de Tela 2026-12-30 às 15 15 54" src="https://github.com/user-attachments/assets/e3e9d6d8-9e1d-4f5c-b56f-2a3410fc1be0" />
 
 | Critério | Peso |
 |---|---|
