@@ -1,5 +1,7 @@
 # 💡 Plataforma do Ideathon DevConverge LATAM Her
 
+> 🇬🇧 **In short:** *a platform I built with Lovable, an AI app builder, for the WoHackers ideathon at DevConverge LATAM Her (Dec 2026). It handled team registration, project submissions and judging, with star ratings, weighted scores and mandatory written feedback.*
+
 Site que criei com a [Lovable](https://lovable.dev) para o ideathon da WoHackers, realizado em 12/12/2026 junto ao evento DevConverge LATAM Her. Ele cuida do evento de ponta a ponta: inscrição dos times, envio das propostas e avaliação dos jurados.
 
 🔗 **[Acesse o site](https://ideathon-wohackers-12122026.lovable.app/)**
